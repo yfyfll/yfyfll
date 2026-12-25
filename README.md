@@ -1,6 +1,5 @@
 <div align="center">
 
-<img src="./banner.webp" alt="Fiona / yfyfll — AI × 网安 × 游戏" width="100%" />
 
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=2600&pause=900&color=D9F99D&center=true&vCenter=true&width=720&lines=Hi+there%2C+I%27m+Fiona+%F0%9F%91%8B;Computer+Science+Student+%7C+Cybersecurity;AI+%C3%97+Security+%C3%97+Games;Always+learning%2C+always+building)](https://git.io/typing-svg)
 
